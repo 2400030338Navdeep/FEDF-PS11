@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Tickets</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-left">Homestay & Tourism Platform</div>
+    <div class="header-right">
+      <a href="index.html" class="header-btn">Home</a>
+    </div>
+  </header>
+  <div class="container">
+    <h2>🎟 Book Your Tickets</h2>
+    <form class="ticket-form">  
+      <label for="destination">Where are you going?</label>
+      <input list="destinations" id="destination" name="destination" placeholder="Enter destination" required>
+      <datalist id="destinations">
+        <option value="Taj Mahal, Agra">
+        <option value="Jaipur, Rajasthan">
+        <option value="Goa Beaches">
+        <option value="Manali, Himachal Pradesh">
+        <option value="Kerala Backwaters">
+        <option value="Varanasi, Uttar Pradesh">
+      </datalist>  
+      <label for="travel-date">Travel Date</label>
+      <input type="date" id="travel-date" name="travel-date" required>
+      <label for="travel-mode">How do you want to travel?</label>
+      <select id="travel-mode" name="travel-mode" required>
+        <option value="">Select an option</option>
+        <option value="flight">✈️ Flight</option>
+        <option value="train">🚆 Train</option>
+        <option value="bus">🚌 Bus</option>
+        <option value="car">🚗 Car</option>
+      </select>
+      <button type="submit">Search Tickets</button>
+    </form>
+  </div>
+</body>
+</html>
